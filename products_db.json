@@ -115,8 +115,8 @@
     "82rkr003r0": {
       "name": "IdeaPad 3 15 - Intel i3, 8 GB RAM, 512 SSD",
       "part_number": "82rkr003r0",
-      "price_current": "Rs. 42,091",
-      "price_original": "Rs. 55,863",
+      "price_current": "Rs. 49,311",
+      "price_original": "Rs. 55,862",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/ideapad/ideapad-s-series/ideapad-3i-gen-7-15-inch-intel/82rkr003r0",
       "status": "In Stock"
     },
@@ -1139,8 +1139,8 @@
     "f0j6r001r0": {
       "name": "Lenovo A100 - Intel i3 ,8GB RAM,512 SSD",
       "part_number": "f0j6r001r0",
-      "price_current": "Rs. 44,182",
-      "price_original": "Rs. 92,432",
+      "price_current": "Rs. 49,090",
+      "price_original": "Rs. 92,431",
       "link": "https://www.lenovo.com/in/outletin/en/p/desktops/lenovo-desktops/a-series-aio/lenovo-a100-aio-24-inch-intel-desktop/f0j6r001r0",
       "status": "In Stock"
     },
@@ -1419,7 +1419,7 @@
     "82x7r003r0": {
       "name": "IdeaPad Slim 3 15 - Intel i3, 8 GB RAM, 512 SSD",
       "part_number": "82x7r003r0",
-      "price_current": "Rs. 45,442",
+      "price_current": "Rs. 50,491",
       "price_original": "Rs. 53,341",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/ideapad/ideapad-s-series/ideapad-slim-3i-gen-8-15-inch-intel/82x7r003r0",
       "status": "In Stock"
@@ -2019,8 +2019,8 @@
     "82uyr000r0": {
       "name": "Lenovo Chromebook - N4500, 4 GB RAM, 64 SSD",
       "part_number": "82uyr000r0",
-      "price_current": "Rs. 22,582",
-      "price_original": "Rs. 35,408",
+      "price_current": "Rs. 25,090",
+      "price_original": "Rs. 35,407",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/lenovo-edu-chromebooks/lenovo-100e-chromebook-gen-3-11-inch-intel/82uyr000r0",
       "status": "In Stock"
     },
@@ -2059,7 +2059,7 @@
     "82w0r002r0": {
       "name": "Lenovo 100e Chromebook - 8 GB RAM, 32 SSD",
       "part_number": "82w0r002r0",
-      "price_current": "Rs. 45,082",
+      "price_current": "Rs. 50,091",
       "price_original": "Rs. 54,020",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/lenovo-edu-chromebooks/lenovo-100e-chromebook-gen-4/82w0r002r0",
       "status": "In Stock"
@@ -2083,8 +2083,8 @@
     "83cqr000r0": {
       "name": "Lenovo V15 - AMD Ryzen 3, 8 GB RAM, 512 SSD",
       "part_number": "83cqr000r0",
-      "price_current": "Rs. 42,561",
-      "price_original": "Rs. 52,380",
+      "price_current": "Rs. 47,291",
+      "price_original": "Rs. 52,381",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/v-series/lenovo-v15-gen-4-15-inch-amd/83cqr000r0",
       "status": "In Stock"
     },
@@ -2187,8 +2187,8 @@
     "f0ggr001r0": {
       "name": "IdeaCentre AIO 3 - 7305, 8 GB RAM, 256 SSD",
       "part_number": "f0ggr001r0",
-      "price_current": "Rs. 31,582",
-      "price_original": "Rs. 54,942",
+      "price_current": "Rs. 41,406",
+      "price_original": "Rs. 54,941",
       "link": "https://www.lenovo.com/in/outletin/en/p/desktops/ideacentre/aio-300-series/ideacentre-aio-3i-gen-7-22-inch-intel/f0ggr001r0",
       "status": "In Stock"
     },
@@ -2254,6 +2254,14 @@
       "price_current": "Rs. 47,332",
       "price_original": "Rs. 1,44,638",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/v-series/lenovo-v15-gen-4-15-inch-intel/83ccr005r0",
+      "status": "In Stock"
+    },
+    "82rkr00fr0": {
+      "name": "IdeaPad 3 15 - Intel i5, 8 GB RAM, 512 GB SSD",
+      "part_number": "82rkr00fr0",
+      "price_current": "Rs. 52,191",
+      "price_original": "Rs. 89,133",
+      "link": "https://www.lenovo.com/in/outletin/en/p/laptops/ideapad/ideapad-s-series/ideapad-3i-gen-7-15-inch-intel/82rkr00fr0",
       "status": "In Stock"
     }
   },
@@ -3528,7 +3536,7 @@
       "price_current": "Rs. 73,493.00",
       "price_original": "Rs. 159,990.00",
       "link": "https://in.store.asus.com/ai-powered-light-weight-laptop-asus-vivobook-16-x1607ca-mb350ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NB15A1-M007L0-RF": {
       "name": "ASUS Vivobook 16 X1607CA-MB139WS (Refurbished Laptop)",
@@ -3568,7 +3576,7 @@
       "price_current": "Rs. 57,393.00",
       "price_original": "Rs. 144,990.00",
       "link": "https://in.store.asus.com/asus-vivobook-s16-m3607ka-sh115ws-oled-ai-laptop-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NB16T2-M00660-RF": {
       "name": "ASUS Vivobook S16 M3607KA-SH099WS;Copilot+ PC(Refurbished Laptop)",
@@ -3576,7 +3584,7 @@
       "price_current": "Rs. 63,742.00",
       "price_original": "Rs. 98,990.00",
       "link": "https://in.store.asus.com/amd-ai-powered-light-weight-laptop-asus-vivobook-s16-m3607ka-sh099ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     }
   }
 }

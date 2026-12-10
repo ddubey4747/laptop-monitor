@@ -2263,6 +2263,14 @@
       "price_original": "Rs. 89,133",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/ideapad/ideapad-s-series/ideapad-3i-gen-7-15-inch-intel/82rkr00fr0",
       "status": "In Stock"
+    },
+    "83j2ctr1ww-pw0l43ag": {
+      "name": "IdeaPad Slim 5 13ARP10",
+      "part_number": "83j2ctr1ww-pw0l43ag",
+      "price_current": "Rs. 46,591",
+      "price_original": "Rs. 51,596",
+      "link": "https://www.lenovo.com/in/outletin/en/p/laptops/ideapad/ideapad-s-series/lenovo-ideapad-slim-5-gen-10-13-inch-amd/83j2ctr1ww-pw0l43ag",
+      "status": "In Stock"
     }
   },
   "asus": {
@@ -2432,7 +2440,7 @@
       "price_current": "Rs. 314,993.00",
       "price_original": "Rs. 509,990.00",
       "link": "https://in.store.asus.com/gaming-laptop-rog-strix-scar-16-g635lx-rw158ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NR0LF1-M00910-RF": {
       "name": "ROG Strix SCAR 18 G835LX-SA187WS (Refurbished Laptop)",
@@ -2664,7 +2672,7 @@
       "price_current": "Rs. 195,993.00",
       "price_original": "Rs. 335,990.00",
       "link": "https://in.store.asus.com/gaming-laptop-rog-zephyrus-g14-ga403wr-qs123ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NR0MD1-M000M0-RF": {
       "name": "ASUS TUF Gaming A16 FA608PP-QT014WS (Refurbished Laptop)",
@@ -2672,7 +2680,7 @@
       "price_current": "Rs. 171,493.00",
       "price_original": "Rs. 305,990.00",
       "link": "https://in.store.asus.com/gaming-laptop-asus-tuf-gaming-a16-fa608pp-qt014ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NR0NG1-M003F0-RF": {
       "name": "ASUS TUF Gaming F16 FX688JPR-QT043WS (Refurbished Laptop)",
@@ -2712,7 +2720,7 @@
       "price_current": "Rs. 64,792.00",
       "price_original": "Rs. 149,990.00",
       "link": "https://in.store.asus.com/ai-powered-light-weight-laptop-asus-vivobook-s14-s3407ca-ly060ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NR0LG1-M00700-RF": {
       "name": "ROG Strix G16 G615LW-RV148WS (Refurbished Laptop)",
@@ -2776,7 +2784,7 @@
       "price_current": "Rs. 64,792.00",
       "price_original": "Rs. 147,990.00",
       "link": "https://in.store.asus.com/ai-powered-light-weight-laptop-asus-vivobook-s14-s3407ca-ly057ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NB16I1-M00530-RF": {
       "name": "ASUS Vivobook S16 S3607CA-SH071WS (Refurbished Laptop)",
@@ -2808,7 +2816,7 @@
       "price_current": "Rs. 59,992.00",
       "price_original": "Rs. 114,990.00",
       "link": "https://in.store.asus.com/intel-ai-powered-light-weight-laptop-asus-vivobook-14-x1407ca-ly1581ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NB1524-M004S0-RF": {
       "name": "ASUS Zenbook S 16 OLED UM5606KA-RJ108WS (Refurbished Laptop)",
@@ -3056,7 +3064,7 @@
       "price_current": "Rs. 52,792.00",
       "price_original": "Rs. 81,990.00",
       "link": "https://in.store.asus.com/amd-ai-powered-light-weight-laptop-asus-vivobook-14-m1407ka-ly131ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90PF05H1-M00M40-RF": {
       "name": "ASUS TUF Mini Tower Gaming Desktop T500MV-13420H022WS (Refurbished Gaming Desktop)",

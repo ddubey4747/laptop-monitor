@@ -1323,7 +1323,7 @@
     "f0j6r000r0": {
       "name": "Lenovo A100 N100 - 8 GB RAM, 512 SSD",
       "part_number": "f0j6r000r0",
-      "price_current": "Rs. 35,191",
+      "price_current": "Rs. 31,006",
       "price_original": "Rs. 36,269",
       "link": "https://www.lenovo.com/in/outletin/en/p/desktops/lenovo-desktops/a-series-aio/lenovo-a100-aio-24-inch-intel-desktop/f0j6r000r0",
       "status": "In Stock"
@@ -2003,8 +2003,8 @@
     "82w0r000r0": {
       "name": "Lenovo 100e Chromebook - 4 GB RAM, 32 SSD",
       "part_number": "82w0r000r0",
-      "price_current": "Rs. 15,091",
-      "price_original": "Rs. 15,810",
+      "price_current": "Rs. 15,020",
+      "price_original": "Rs. 15,809",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/lenovo-edu-chromebooks/lenovo-100e-chromebook-gen-4/82w0r000r0",
       "status": "In Stock"
     },
@@ -2019,7 +2019,7 @@
     "82uyr000r0": {
       "name": "Lenovo Chromebook - N4500, 4 GB RAM, 64 SSD",
       "part_number": "82uyr000r0",
-      "price_current": "Rs. 22,582",
+      "price_current": "Rs. 18,919",
       "price_original": "Rs. 35,408",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/lenovo-edu-chromebooks/lenovo-100e-chromebook-gen-3-11-inch-intel/82uyr000r0",
       "status": "In Stock"
@@ -2083,8 +2083,8 @@
     "83cqr000r0": {
       "name": "Lenovo V15 - AMD Ryzen 3, 8 GB RAM, 512 SSD",
       "part_number": "83cqr000r0",
-      "price_current": "Rs. 47,291",
-      "price_original": "Rs. 52,381",
+      "price_current": "Rs. 34,299",
+      "price_original": "Rs. 52,380",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/v-series/lenovo-v15-gen-4-15-inch-amd/83cqr000r0",
       "status": "In Stock"
     },
@@ -2187,7 +2187,7 @@
     "f0ggr001r0": {
       "name": "IdeaCentre AIO 3 - 7305, 8 GB RAM, 256 SSD",
       "part_number": "f0ggr001r0",
-      "price_current": "Rs. 41,406",
+      "price_current": "Rs. 27,999",
       "price_original": "Rs. 54,941",
       "link": "https://www.lenovo.com/in/outletin/en/p/desktops/ideacentre/aio-300-series/ideacentre-aio-3i-gen-7-22-inch-intel/f0ggr001r0",
       "status": "In Stock"
@@ -2235,7 +2235,7 @@
     "82n3r001r0": {
       "name": "IdeaPad Flex 3 - N4500, 4 GB RAM, 128 SSD",
       "part_number": "82n3r001r0",
-      "price_current": "Rs. 31,191",
+      "price_current": "Rs. 27,298",
       "price_original": "Rs. 39,276",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/lenovo-edu-chromebooks/ideapad-flex-3i-chromebook-gen-6-(11-inch-intel)/82n3r001r0",
       "status": "In Stock"
@@ -2291,8 +2291,8 @@
     "83ccr003r0": {
       "name": "Lenovo V15 - Intel i3, 8 GB RAM, 512 SSD",
       "part_number": "83ccr003r0",
-      "price_current": "Rs. 45,590",
-      "price_original": "Rs. 56,745",
+      "price_current": "Rs. 41,032",
+      "price_original": "Rs. 56,746",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/v-series/lenovo-v15-gen-4-15-inch-intel/83ccr003r0",
       "status": "In Stock"
     },
@@ -2307,17 +2307,25 @@
     "82ttr007r0": {
       "name": "Lenovo V15 - Intel i3, 8 GB RAM, 512 SSD",
       "part_number": "82ttr007r0",
-      "price_current": "Rs. 45,590",
-      "price_original": "Rs. 60,237",
+      "price_current": "Rs. 41,032",
+      "price_original": "Rs. 60,238",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/v-series/lenovo-v15-gen-3-15-inch-intel/82ttr007r0",
       "status": "In Stock"
     },
     "83hdr000r0": {
       "name": "Lenovo V14 - Intel i3, 8 GB RAM, 512 SSD",
       "part_number": "83hdr000r0",
-      "price_current": "Rs. 45,590",
-      "price_original": "Rs. 1,27,497",
+      "price_current": "Rs. 41,032",
+      "price_original": "Rs. 1,27,498",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/lenovo-laptops/v-series/lenovo-v14-gen-5-14-inch-intel/83hdr000r0",
+      "status": "In Stock"
+    },
+    "90xwr004r0": {
+      "name": "IdeaCentre Tower - Intel i3, 8 GB RAM, 512 SSD",
+      "part_number": "90xwr004r0",
+      "price_current": "Rs. 41,293",
+      "price_original": "Rs. 81,956",
+      "link": "https://www.lenovo.com/in/outletin/en/p/desktops/ideacentre/500-series/lenovo-ideacentre-tower-gen-9-8l,-intel/90xwr004r0",
       "status": "In Stock"
     }
   },

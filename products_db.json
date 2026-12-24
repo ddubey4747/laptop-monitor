@@ -3744,7 +3744,7 @@
       "price_current": "Rs. 47,243.00",
       "price_original": "Rs. 111,990.00",
       "link": "https://in.store.asus.com/asus-vivobook-15-m1502naq-bq119ws-amd-ryzen-laptop-html-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NB14Y1-M00D90-RF": {
       "name": "ASUS Vivobook 14 Flip TP3407SA-SG183WS;Copilot+ PC(Refurbished Laptop)",
@@ -3752,7 +3752,7 @@
       "price_current": "Rs. 67,193.00",
       "price_original": "Rs. 176,990.00",
       "link": "https://in.store.asus.com/asus-vivobook-14-flip-tp3407sa-sg183ws-oled-touchscreen-copilot-pc-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NB13U2-M00MD0-RF": {
       "name": "ASUS Vivobook 14 X1404VAP-EB1541WS (Refurbished Laptop)",
@@ -3760,7 +3760,7 @@
       "price_current": "Rs. 44,243.00",
       "price_original": "Rs. 95,990.00",
       "link": "https://in.store.asus.com/light-weight-laptop-asus-vivobook-14-x1404vap-eb1541ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NB13U2-M00MF0-RF": {
       "name": "ASUS Vivobook 14 X1404VAP-EB1521WS (Refurbished Laptop)",
@@ -3792,7 +3792,7 @@
       "price_current": "Rs. 118,993.00",
       "price_original": "Rs. 273,990.00",
       "link": "https://in.store.asus.com/asus-zenbook-s16-um5606ga-sr248ws-thin-light-weight-touchscreen-ai-laptop-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     }
   }
 }

@@ -1259,8 +1259,8 @@
     "82r4r004r0": {
       "name": "IdeaPad 1 15 - AMD Ryzen 5, 8 GB RAM, 512 SSD",
       "part_number": "82r4r004r0",
-      "price_current": "Rs. 42,651",
-      "price_original": "Rs. 55,377",
+      "price_current": "Rs. 49,840",
+      "price_original": "Rs. 55,378",
       "link": "https://www.lenovo.com/in/outletin/en/p/laptops/ideapad/ideapad-100/ideapad-1-gen-7-15-inch-amd/82r4r004r0",
       "status": "In Stock"
     },
@@ -2432,7 +2432,7 @@
       "price_current": "Rs. 65,093.00",
       "price_original": "Rs. 122,990.00",
       "link": "https://in.store.asus.com/ai-powered-light-weight-laptop-asus-zenbook-a14-ux3407qa-qd259ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NR0432-M02540-RF": {
       "name": "ROG Strix SCAR 17 G732LXS-HG059T (Refurbished Laptop)",
@@ -3832,7 +3832,7 @@
       "price_current": "Rs. 51,992.00",
       "price_original": "Rs. 80,990.00",
       "link": "https://in.store.asus.com/light-weight-asus-vivobook-s14-s3407va-ly075ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     },
     "90NR0NA1-M00790-RF": {
       "name": "ASUS TUF Gaming F16 FX608JHR-RV135WS (Refurbished Laptop)",
@@ -3848,7 +3848,7 @@
       "price_current": "Rs. 67,193.00",
       "price_original": "Rs. 99,990.00",
       "link": "https://in.store.asus.com/gaming-laptop-asus-tuf-gaming-f16-fx607vjb-rl215ws-refurbished-laptop.html",
-      "status": "In Stock"
+      "status": "Out of Stock"
     }
   }
 }
